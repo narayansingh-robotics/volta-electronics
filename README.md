@@ -1,6 +1,6 @@
 # VOLTA Electronics — Sample Concept
 
-A cinematic sample website concept for a multi-brand phone & electronics shop, created by Gurugram Web Studio.
+A cinematic sample website concept for a multi-brand phone & electronics shop, created by Horizon Web Studio.
 
 Live demo: https://narayansingh-robotics.github.io/volta-electronics/
 
